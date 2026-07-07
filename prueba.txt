@@ -1,1 +1,3 @@
 esto es una prueba
+seccion 2
+Aqui deberías escribir la sección 2
